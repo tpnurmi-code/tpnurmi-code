@@ -31,7 +31,9 @@ GBB investigates whether biologically meaningful properties of neural population
 Author of 15 peer-reviewed journal articles, including first- and corresponding-author publications in *NeuroImage*, *NeuroImage: Clinical*, *European Journal of Neuroscience* and *Frontiers in Human Neuroscience*.
 ## Neuroimaging expertise
 **Neuroimaging methods** Functional magnetic resonance imaging (fMRI) · Magnetoencephalography (MEG)
-**Data (pre)processing and analysis** Matlab/SPM · MNE-Python, region-of-interest analysis, neuroimaging time-series analysis, spectral analysis
+
+**Data (pre)processing and analysis** Matlab/SPM · MNE-Python, source reconstruction, region-of-interest analysis, neuroimaging time-series analysis, spectral analysis
+
 **Experiments** Experimental design, Presentation software
 
 ## Computational expertise
@@ -39,8 +41,6 @@ Author of 15 peer-reviewed journal articles, including first- and corresponding-
 **Programming:** Python · PyTorch · MATLAB · R · C++
 
 **Scientific computing:** Nonlinear dynamical modelling · Machine learning · Statistical inference · Signal processing · High-performance computing (Slurm)
-
-**Neuroimaging:** fMRI · MEG · MNE-Python · SPM · Source reconstruction
 
 ## Academic profiles
 
