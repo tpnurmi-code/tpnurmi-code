@@ -6,6 +6,7 @@ I am a researcher working at the intersection of computational neuroscience, qua
 
 ## Research interests
 
+- Human sensorimotor system and proprioceptive (movement and position sense of the body) provessing in the brain
 - Interpretable machine learning and scientific AI
 - Nonlinear dynamical systems and inverse problems
 - Mechanistic modelling of brain function
@@ -28,6 +29,10 @@ GBB investigates whether biologically meaningful properties of neural population
 - **Postdoctoral research** — University of Jyväskylä, 2024–2026
 
 Author of 15 peer-reviewed journal articles, including first- and corresponding-author publications in *NeuroImage*, *NeuroImage: Clinical*, *European Journal of Neuroscience* and *Frontiers in Human Neuroscience*.
+## Neuroimaging expertise
+**Neuroimaging methods** Functional magnetic resonance imaging (fMRI) · Magnetoencephalography (MEG)
+**Data (pre)processing and analysis** Matlab/SPM · MNE-Python, region-of-interest analysis, neuroimaging time-series analysis, spectral analysis
+**Experiments** Experimental design, Presentation software
 
 ## Computational expertise
 
